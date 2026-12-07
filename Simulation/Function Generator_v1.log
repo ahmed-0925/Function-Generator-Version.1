@@ -1,0 +1,21 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\amok2\OneDrive\Desktop\Documents\LTspice\Function Generator\Function Generator v.1\Function Generator_v2.net
+Start Time: Sun Jun 28 00:23:35 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+Simulation stopped by user.
+Total elapsed time: 55.349 seconds.
+
+Files loaded:
+C:\Users\amok2\OneDrive\Desktop\Documents\LTspice\Function Generator\Function Generator v.1\Function Generator_v2.net
+C:\Users\amok2\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\amok2\OneDrive\Desktop\Documents\LTspice\Function Generator\Function Generator v.1\LM358.MOD
+
